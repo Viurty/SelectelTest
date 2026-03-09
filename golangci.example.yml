@@ -1,0 +1,20 @@
+# Конфигурация запуска loglint как module plugin в golangci-lint.
+# Сначала соберите кастомный binary командой `golangci-lint custom`
+# с файлом `.custom-gcl.yml` из этого репозитория.
+
+version: "2"
+
+linters:
+  default: none
+  enable:
+    - loglint
+  settings:
+    custom:
+      loglint:
+        type: module
+        description: Проверка качества лог-сообщений (slog/zap)
+        settings:
+          sensitive-keywords:
+            - password
+            - token
+            - api_key

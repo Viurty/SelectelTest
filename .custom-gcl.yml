@@ -1,0 +1,7 @@
+# Конфигурация для сборки кастомного binary golangci-lint с модульным плагином loglint.
+# Используется командой `golangci-lint custom`.
+version: v2.5.0
+plugins:
+  - module: github.com/Viurty/SelectelTest
+    import: github.com/Viurty/SelectelTest/pkg/golangci
+    path: /Users/m.antyaskin/Documents/Selectel
